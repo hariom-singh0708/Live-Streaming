@@ -1,0 +1,238 @@
+MODULE 1: PROJECT SETUP & CONFIGURATION
+
+🎯 Foundation
+
+Includes
+
+Vite + React setup
+
+Node + Express setup
+
+Environment variables
+
+MongoDB connection
+
+Folder structure (already done)
+
+Deliverables
+
+App runs on localhost
+
+DB connected
+
+Empty routes working
+
+🟢 MODULE 2: AUTHENTICATION & AUTHORIZATION
+
+🎯 User identity & security
+
+Features
+
+Student & Teacher registration
+
+Login (JWT)
+
+Role-based access
+
+Protected routes
+
+Backend
+
+User model
+
+Auth APIs
+
+JWT middleware
+
+Frontend
+
+Login / Register pages
+
+Token handling
+
+🟢 MODULE 3: USER ROLE MANAGEMENT
+
+🎯 Control who can do what
+
+Features
+Role	Access
+Teacher	Create / Start meeting
+Student	Join meeting
+Both	Chat
+Tech
+
+Role middleware (backend)
+
+Route guards (frontend)
+
+🟢 MODULE 4: MEETING MANAGEMENT
+
+🎯 Classroom creation system
+
+Features
+
+Create meeting
+
+Generate meeting ID
+
+Password protection
+
+Join meeting
+
+Track live status
+
+Backend
+
+Meeting model
+
+Create / join APIs
+
+Frontend
+
+Teacher dashboard
+
+Student join page
+
+🟢 MODULE 5: SOCKET.IO REAL-TIME CORE
+
+🎯 Real-time backbone
+
+Features
+
+Socket authentication
+
+Join / leave room
+
+User presence
+
+Broadcast events
+
+Events
+join-room
+leave-room
+user-joined
+user-left
+
+🟢 MODULE 6: MEDIASOUP CORE (SFU)
+
+🎯 Heart of live streaming
+
+Features
+
+Mediasoup worker
+
+Router creation
+
+WebRTC transports
+
+Producer (teacher)
+
+Consumer (student)
+
+Handles
+
+Audio
+
+Video
+
+Screen share
+
+🟢 MODULE 7: WEBRTC CLIENT INTEGRATION
+
+🎯 Browser media handling
+
+Teacher
+
+Camera stream
+
+Mic stream
+
+Screen sharing
+
+Student
+
+Receive stream
+
+Play video/audio
+
+🟢 MODULE 8: LIVE INTERACTION FEATURES
+
+🎯 Engagement
+
+Features
+
+Live chat
+
+Raise hand
+
+Reactions
+
+Mute student
+
+Allow mic
+
+Tech
+
+Socket.IO
+
+WebRTC track control
+
+🟢 MODULE 9: CLASS MANAGEMENT
+
+🎯 Teacher control
+
+Features
+
+Participant list
+
+Remove student
+
+Mute all
+
+End class
+
+🟢 MODULE 10: PERFORMANCE OPTIMIZATION
+
+🎯 Low latency guarantee
+
+Optimizations
+
+Codec tuning
+
+Transport reuse
+
+Bandwidth limits
+
+Video quality control
+
+🟢 MODULE 11: SECURITY & STABILITY
+
+🎯 Production readiness
+
+Includes
+
+Socket auth
+
+Rate limiting
+
+Meeting password validation
+
+TURN server config
+
+🟢 MODULE 12: DEPLOYMENT & SCALING
+
+🎯 Go live
+
+Includes
+
+Production build
+
+HTTPS (mandatory for WebRTC)
+
+TURN server
+
+PM2 / Docker
+
+🧠 MODULE DEPENDENCY FLOW (VERY IMPORTANT)
+1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9 → 10 → 11 → 12
+
